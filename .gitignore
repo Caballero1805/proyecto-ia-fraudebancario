@@ -1,0 +1,20 @@
+# Ignorar el dataset porque pesa más de 100MB (límite de GitHub)
+data/creditcard.csv
+
+# Archivos de caché de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Archivos del sistema
+Thumbs.db
+.DS_Store
+
+# Resultados generados (opcional, para mantener el repo limpio)
+results/graficas/*.png
+results/metricas_modelos.csv
